@@ -11,13 +11,12 @@ title: 👥 Staff Members
 ## Admins
 - **anneizzle**
 - **SwankopotamusRex**
--  **Lariatt_**
+- **Lariatt_**
 - **Desiderata_**
   
 ## Moderators
 - **Chuckiefunk** 
-- **Darkeyke**
-- **Karma_3e**
+- **Lord_Darkeyke**
 - **Cola57_dg**
 - **SalubriousDave**
 - **Cadres**
@@ -26,7 +25,7 @@ title: 👥 Staff Members
 - **Desiderata_**
 - **ChunkyPumpkin**
 - **Silver_Seven**
-- **Darkeyke**
+- **Lord_Darkeyke**
 - **Luiethelilac**
 - **Nimbrahil**
 - **Last_Freelancer**
@@ -66,17 +65,18 @@ General Staff applications are open.
 - **mufkip** — Retired Founder
 - **Madaam_Ragnarok** — Former Admin  
 - **Taco_Cat898** — Former Admin  
-- **DerrylHopkins** — Former Admin  
+- **DerrylHopkins** — Retired Admin  
 - **ShadowVoid** — Former Admin  
 - **NixStyx** — Former Admin & Architect
 - **oPqnda** — Former Moderator  
-- **_TheFlash** — Former Moderator  
-- **Rankork** — Former Moderator  
+- **_TheFlash** — Retired Moderator  
+- **Rankork** — Retired Moderator  
 - **carolinecraft01** — Former Moderator  
-- **ElliottPlays** — Former Moderator  
+- **ElliottPlays** — Retired Moderator  
 - **Jimidabob05** — Former Moderator
 - **KumikoStickers** — Former Moderator
 - **DaysGoneDead** — Former Moderator & Architect
+- **Karma_3e** — Retired Moderator
 
 ---
 
