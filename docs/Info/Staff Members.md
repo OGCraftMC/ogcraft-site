@@ -35,7 +35,7 @@ title: 👥 Staff Members
 ## Engineers
 - **RedstoneSam**
 - **DoritoWithAGun**
-- **BrokenUnit**
+
 
 ## Developers
 - **\_roman_emperor_**
@@ -77,6 +77,7 @@ General Staff applications are open.
 - **KumikoStickers** — Former Moderator
 - **DaysGoneDead** — Former Moderator & Architect
 - **Karma_3e** — Retired Moderator
+- **BrokenUnit** — Former Engineer
 
 ---
 
