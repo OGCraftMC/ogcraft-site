@@ -1,6 +1,8 @@
 # Player Warp Rules
  
 **Effective Date:** 15th October 2026
+
+**Last Updated:** 1st December 2026
  
 Players are entitled to create their own Player Warps ("Pwarps") provided they comply with the rules below.
  
@@ -139,7 +141,7 @@ Examples:
  
 #### Stock Requirement
  
-If 50% or more of a shop's inventory is out of stock, a 7-day removal timer begins.
+If 50% or more of a shop's inventory is out of stock, the shop's Pwarp will be removed by staff during review.
 
 If you have buy chests, as in you are buying from players, and your balance means you cannot purchase those items, or the chests fill up and therefore cannot purchase those items, those shops are deemed "out of stock"
 
